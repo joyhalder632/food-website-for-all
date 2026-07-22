@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍔 Food Express</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>🍔 Food Express</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Fresh & Delicious Food</h2>
+    <p>Hot & Fresh Food Delivered To Your Door</p>
+    <a href="menu.html" class="btn">Order Now</a>
+</section>
+
+<section class="special">
+    <h2>🔥 Today's Special</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images.jpg" alt="Chop">
+            <h3>আলুর চপ</h3>
+            <p>₹10</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="12.jpg" alt="Egg Chop">
+            <h3>ডিমের চপ</h3>
+            <p>₹20</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="hh.jpg" alt="Cutlet">
+            <h3>ভেজ কাটলেট</h3>
+            <p>₹25</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="offer">
+    <h2>🎉 Today's Offer</h2>
+    <h3>Buy 2 Get 1 Free</h3>
+</section>
+<section class="special">
+    <h2>🔥 Today's Special</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images.jpg">
+            <h3>আলুর চপ</h3>
+            <p>₹10</p>
+            <button onclick="addToCart('আলুর চপ',10)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="12.jpg">
+            <h3>ডিমের চপ</h3>
+            <p>₹20</p>
+            <button onclick="addToCart('ডিমের চপ',20)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- এখানেই এই অংশটা যোগ করবে -->
+<section class="cart">
+    <h2>🛒 Cart</h2>
+
+    <ul id="cart-list"></ul>
+
+    <h3>Total : ₹<span id="total-price">0</span></h3>
+
+    <button onclick="orderWhatsApp()">WhatsApp Order</button>
+</section>
+
+<section class="payment">
+    <h2>💳 Payment Methods</h2>
+    ...
+</section>
+
+<section class="payment">
+    <h2>💳 Payment Methods</h2>
+
+    <ul>
+        <li>Cash on Delivery</li>
+        <li>PhonePe</li>
+        <li>Google Pay</li>
+        <li>UPI</li>
+        <li>Razorpay</li>
+    </ul>
+</section>
+
+<section class="whatsapp">
+    <h2>📱 WhatsApp Order</h2>
+
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">
+        <button>Order on WhatsApp</button>
+    </a>
+</section>
+
+<section class="map">
+    <h2>📍 Our Location</h2>
+
+    <iframe
+        src="https://www.google.com/maps?q=Kolkata&output=embed"
+        width="100%"
+        height="350"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</section>
+
+<footer>
+    <h3>© 2026 Food Express</h3>
+    <p>Fresh Food • Fast Delivery</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
